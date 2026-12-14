@@ -1,0 +1,50 @@
+td,
+th {
+	border-top: 2px dashed cyan;
+	border-left: 5px double red;
+}
+
+.number {
+	text-align: right;
+}
+
+img {
+	border-radius: 50%;
+	height: 40px;
+	width: 40px;
+}
+
+.List {
+	display: flex;
+	flex-direction: row;
+	justify-content: space-around;
+	font-size: large;
+}
+
+ul {
+	list-style-type: disc;
+}
+
+.Form_layout {
+	margin: 10px;
+	padding: 10px 30px;
+	border-color: #0f0f6f;
+	text-align: center;
+}
+
+.Form_button {
+	padding: 5px 10px;
+	border-radius: 10%;
+}
+
+#Form_submit:hover {
+	cursor: pointer;
+	background-color: green;
+	color: white;
+}
+
+#Form_reset:hover {
+	cursor: pointer;
+	background-color: #ff0000;
+	color: white;
+}
